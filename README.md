@@ -3,7 +3,6 @@ I edited this file in github
 
 Data Nerds! This repo contains all the Excel files needed to follow along my free course: [Excel for Data Analytics](https://lukebarousse.com/excel)
 
-[![Excel for Data Analytics](0_Resources/Images/Excel_Data_Analytics_v2.png)]
 
 ## ⚠️ Downloading Excel Files
 
